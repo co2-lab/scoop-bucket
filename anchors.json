@@ -1,19 +1,19 @@
 {
-    "version": "0.2.26",
+    "version": "0.2.27",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.26/anchors_0.2.26_windows_amd64.zip",
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.27/anchors_0.2.27_windows_amd64.zip",
             "bin": [
                 "anchors.exe"
             ],
-            "hash": "e54f6978363d5ddb7c65b7ff25051a5a293adf16e339764543bb1a9cf00f6950"
+            "hash": "c313c9053f57953dbe5c24ee3526d750b8dd3321546f4fb507da6f9e19ad1dc9"
         },
         "arm64": {
-            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.26/anchors_0.2.26_windows_arm64.zip",
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.27/anchors_0.2.27_windows_arm64.zip",
             "bin": [
                 "anchors.exe"
             ],
-            "hash": "dc10f4c0e8c376bd6195f2026b36e29c5cc136b6c04a48ec4f4533b1aadbd621"
+            "hash": "85150b90d65d5cc2f81c24ebcc0a9ee3c9bfd407fdd53b97c850ec8622863793"
         }
     },
     "homepage": "https://anchors.co2lab.io",
